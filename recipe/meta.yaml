@@ -1,5 +1,6 @@
 {% set version = "3.55.0.0" %}
-{% set sqlite_version = "3.54.1" %}
+{# APSW versions are "<sqlite version>.<apsw revision>", e.g. 3.55.0.0 -> SQLite 3.55.0 #}
+{% set sqlite_version = version.split("-")[0].rsplit(".", 1)[0] %}
 
 package:
   name: apsw
